@@ -354,6 +354,11 @@
       "observedAt": "2026-11-30T22:30:25.488Z",
       "databricks": 1457541,
       "snowflake": 1453540
+    },
+    {
+      "observedAt": "2026-12-01T11:07:37.871Z",
+      "databricks": 1457898,
+      "snowflake": 1453745
     }
   ],
   "collection": {
@@ -361,23 +366,23 @@
     "source": "github-actions-public-html",
     "event": "schedule",
     "requestId": null,
-    "lastScheduledAttemptAt": "2026-11-30T22:30:23.962Z",
-    "lastScheduledSuccessAt": "2026-11-30T22:30:25.488Z",
-    "runUrl": "https://github.com/Hyunsoo-Ryan-Lee/linkedin-follower-race/actions/runs/46527743402",
-    "attemptedAt": "2026-11-30T22:30:23.962Z",
-    "completedAt": "2026-11-30T22:30:25.488Z",
-    "lastSuccessAt": "2026-11-30T22:30:25.488Z",
+    "lastScheduledAttemptAt": "2026-12-01T11:07:36.477Z",
+    "lastScheduledSuccessAt": "2026-12-01T11:07:37.871Z",
+    "runUrl": "https://github.com/Hyunsoo-Ryan-Lee/linkedin-follower-race/actions/runs/46633358420",
+    "attemptedAt": "2026-12-01T11:07:36.477Z",
+    "completedAt": "2026-12-01T11:07:37.871Z",
+    "lastSuccessAt": "2026-12-01T11:07:37.871Z",
     "companies": {
       "databricks": {
         "state": "ok",
         "httpStatus": 200,
-        "count": 1457541,
+        "count": 1457898,
         "sourceUrl": "https://www.linkedin.com/company/databricks/"
       },
       "snowflake": {
         "state": "ok",
         "httpStatus": 200,
-        "count": 1453540,
+        "count": 1453745,
         "sourceUrl": "https://www.linkedin.com/company/snowflake-computing/"
       }
     }
