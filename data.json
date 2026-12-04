@@ -367,27 +367,27 @@
     }
   ],
   "collection": {
-    "state": "ok",
+    "state": "blocked",
     "source": "github-actions-public-html",
     "event": "schedule",
     "requestId": null,
-    "lastScheduledAttemptAt": "2026-12-03T10:45:01.783Z",
+    "lastScheduledAttemptAt": "2026-12-04T07:15:42.872Z",
     "lastScheduledSuccessAt": "2026-12-03T10:45:03.115Z",
-    "runUrl": "https://github.com/Hyunsoo-Ryan-Lee/linkedin-follower-race/actions/runs/47089130181",
-    "attemptedAt": "2026-12-03T10:45:01.783Z",
-    "completedAt": "2026-12-03T10:45:03.115Z",
+    "runUrl": "https://github.com/Hyunsoo-Ryan-Lee/linkedin-follower-race/actions/runs/47287771813",
+    "attemptedAt": "2026-12-04T07:15:42.872Z",
+    "completedAt": "2026-12-04T07:15:43.836Z",
     "lastSuccessAt": "2026-12-03T10:45:03.115Z",
     "companies": {
       "databricks": {
-        "state": "ok",
-        "httpStatus": 200,
-        "count": 1459795,
+        "state": "blocked",
+        "httpStatus": 429,
+        "message": "LinkedIn returned HTTP 429",
         "sourceUrl": "https://www.linkedin.com/company/databricks/"
       },
       "snowflake": {
         "state": "ok",
         "httpStatus": 200,
-        "count": 1455001,
+        "count": 1455392,
         "sourceUrl": "https://www.linkedin.com/company/snowflake-computing/"
       }
     }
